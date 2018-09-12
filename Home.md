@@ -1,3 +1,4 @@
-Welcome to the PetPal wiki!
+# PetPal
+### [insert slogan here]
 
-Gonna have a good time 🗡 
+"Offering pet owners a peace of mind whenever they need someone to look after their pet, ... 'while' providing opportunities for pet lovers who wants to use their available time to enjoy the company of other animals (pets) ..."
